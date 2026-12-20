@@ -1,6 +1,6 @@
 # 算命的科学
 
-![screenshot](https://github.com/cp110/Fortunetell/blob/main/img/screenshot.jpg)
+![screenshot](https://github.com/hic94/Fortunetell/blob/main/img/screenshot.jpg)
 
 ## 原理揭秘
 
